@@ -31,13 +31,11 @@ yarn-error.log*
 .pnpm-debug.log*
 
 # env files (can opt-in for committing if needed)
-.env*
 
 # vercel
 .vercel
 
 .kiro/*
-.vscode/*
 
 # typescript
 *.tsbuildinfo
@@ -50,7 +48,6 @@ Desktop.ini
 $RECYCLE.BIN/
 
 # IDE and editor files
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -115,7 +112,6 @@ storybook-static
 .temp/
 
 # Editor directories and files
-.vscode/*
 !.vscode/extensions.json
 .idea
 *.suo
@@ -147,3 +143,4 @@ storybook-static
 .vercel
 
 .vercel
+config.bat
