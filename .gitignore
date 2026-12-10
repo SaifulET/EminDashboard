@@ -30,7 +30,43 @@ yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# env files (can opt-in for committing if needed)
+# Environment files
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+
+# Build artifacts
+.next/
+dist/
+build/
+coverage/
+out/
+
+# Untrusted IDE configurations
+.vscode/
+.idea/
+
+# Private keys and credentials
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+credentials.json
+secrets.json
+
+# Local backups and forensic evidence
+_quarantine_forensics/
+_verified_baseline_backup/
+_pre_push_source_backup/
+_modified_source_backup/
+
+# Logs
+*.log
 
 # vercel
 .vercel
